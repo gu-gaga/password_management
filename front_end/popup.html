@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>密码管理器</title>
+    <style>
+        body { width: 400px; font-family: sans-serif; padding: 15px; margin: 0; }
+        .hidden { display: none; } /* 用于控制界面切换 */
+        .card { border: 1px solid #ddd; padding: 10px; margin-bottom: 8px; border-radius: 5px; }
+        .btn-del { color: red; cursor: pointer; float: right; }
+        .btn-update { color: blue; cursor: pointer; float: right; margin-right: 10px; }
+        input { width: 100%; margin-bottom: 10px; padding: 5px; box-sizing: border-box; }
+        button { width: 100%; padding: 8px; background: #007bff; color: white; border: none; cursor: pointer; }
+        button:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <h3>🔒密码管理器</h3>
+
+    <div id="login-section">
+        <input type="password" id="master-pwd" placeholder="请输入主密码">
+        <button id="login-btn">登录系统</button>
+    </div>
+
+    <div id="vault-section" class="hidden">
+        <div id="pwd-list"></div>
+
+        <hr>
+        <h4>添加新密码</h4>
+        <input type="text" id="new-web" placeholder="网站">
+        <input type="text" id="new-user" placeholder="用户名">
+        <input type="password" id="new-pwd" placeholder="密码">
+        <button id="add-btn">保存</button>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
